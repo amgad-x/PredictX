@@ -1,0 +1,23 @@
+# Behandle alle C#-Dateien als Text mit Unix-Zeilenenden (LF)
+*.cs text eol=lf
+
+# Projektdateien (XML-basiert) – ebenfalls als Text behandeln
+*.csproj text eol=lf
+*.sln text eol=lf
+*.config text eol=lf
+*.targets text eol=lf
+
+# JSON und Markdown-Dateien als Text behandeln
+*.json text eol=lf
+*.md text eol=lf
+
+# Bilddateien als Binärdateien kennzeichnen
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+
+# Schriftarten oder Binärdateien (nicht mergen)
+*.ttf binary
+*.dll binary
+*.exe binary
